@@ -1,0 +1,1 @@
+# encapsulation_metod7_0605
